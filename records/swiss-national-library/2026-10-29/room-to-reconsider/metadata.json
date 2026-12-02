@@ -26,22 +26,45 @@
   "institutional_action": {
     "type": "accepted_digital_deposit",
     "confirmation_date": "2026-10-29",
-    "processing": "in_progress",
-    "future_collection_integration": "stated_by_institution_completion_unverified"
+    "processing": "in_progress_at_original_confirmation",
+    "future_collection_integration": "stated_by_institution_on_2026-10-29",
+    "subsequent_catalogue_inclusion_verified": "2026-12-03"
   },
   "catalogue": {
-    "title_specific_public_record_url": null,
-    "persistent_identifier": null,
-    "public_catalogue_inclusion": "not_yet_verified",
-    "completed_collection_integration": "not_yet_verified",
-    "public_full_text_access": "not_yet_verified"
+    "title_specific_public_record_url": "https://nb-helveticat.primo.exlibrisgroup.com/permalink/41SNL_51_INST/ci8m25/alma991020744455103976",
+    "persistent_identifier": "urn:nbn:ch:bel-2610300838581.620206586740",
+    "public_catalogue_inclusion": "verified",
+    "completed_collection_integration": "online_resource_listed_with_digital_collections_link",
+    "public_full_text_access": "not_independently_verified",
+    "alma_mms_id": "991020744455103976",
+    "institutional_permalink": "https://permalink.snl.ch/bib/sz991020744455103976",
+    "urn_resolver_url": "https://nbn-resolving.org/urn:nbn:ch:bel-2610300838581.620206586740",
+    "availability_label": "Available Online",
+    "material": "1 Online-Ressource",
+    "catalogue_note": "Titel und Beschreibung vom Lieferanten (29.10.2026)",
+    "catalogue_editor": "Moe Jia",
+    "digital_collections_access_url": "https://www.e-helvetica.nb.admin.ch/directAccess?id=bel-2610300838581.620206586740",
+    "catalogue_verification_date": "2026-12-03",
+    "catalogue_creation_date": "not_established",
+    "verification_basis": "Verified archived search results and browser PDF showing title-specific details; live permalink returned HTTP 200 but client-rendered metadata was not extracted."
   },
   "evidence": {
     "private_institutional_correspondence_retained": true,
     "private_correspondence_published": false,
-    "public_title_specific_institutional_evidence_url": null,
-    "public_capture_files": [],
-    "bibliographic_reference_is_institutional_evidence": false
+    "public_title_specific_institutional_evidence_url": "https://nb-helveticat.primo.exlibrisgroup.com/permalink/41SNL_51_INST/ci8m25/alma991020744455103976",
+    "public_capture_files": [
+      "records/swiss-national-library/2026-10-29/room-to-reconsider/evidence/catalogue-record.pdf"
+    ],
+    "bibliographic_reference_is_institutional_evidence": false,
+    "preserved_in_repository": true,
+    "public_search_url": "https://nb-helveticat.primo.exlibrisgroup.com/discovery/search?query=any,contains,Johnny%20Kao&tab=LibraryCatalog&search_scope=MyInstitution&vid=41SNL_51_INST:helveticall&lang=en&offset=0",
+    "public_search_wayback_url": "https://web.archive.org/web/20261202155427/https://nb-helveticat.primo.exlibrisgroup.com/discovery/search?query=any,contains,Johnny%20Kao&tab=LibraryCatalog&search_scope=MyInstitution&vid=41SNL_51_INST:helveticall&lang=en&offset=0",
+    "wayback_timestamp_utc": "2026-12-02T15:54:27Z",
+    "wayback_search_result_verified": true,
+    "individual_catalogue_wayback_snapshot_status": "not_supplied",
+    "capture_manifest": "records/swiss-national-library/2026-10-29/room-to-reconsider/evidence/capture-manifest.json",
+    "pdf_sha256": "12d5c273cf8130e40088ef0b70fd5a00ea44795e6cb19ec692a0da4aaf90e995"
   },
-  "scope": "Institutional acceptance of an EPUB deposit confirmed; catalogue inclusion and public digital access not yet verified."
+  "scope": "EPUB deposit acceptance confirmed on 2026-10-29; public catalogue inclusion and online resource listing verified on 2026-12-03. Independent anonymous full-text access is not verified.",
+  "last_evidence_update": "2026-12-03"
 }
