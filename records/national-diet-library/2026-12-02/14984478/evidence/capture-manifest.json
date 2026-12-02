@@ -1,0 +1,31 @@
+{
+  "description": "Print-to-PDF copy of the official NDL catalogue webpage",
+  "source_url": "https://ndlsearch.ndl.go.jp/books/R100000039-I14984478",
+  "original_file_name": "How to stay in control when AI does the work _ a practical framework for delegation, judgment, and accountability _ NDLサーチ _ 国立国会図書館.pdf",
+  "stored_file_name": "catalogue-record.pdf",
+  "repository_path": "records/national-diet-library/2026-12-02/14984478/evidence/catalogue-record.pdf",
+  "source_type": "Official NDL Search catalogue webpage printed to PDF",
+  "observed_document_print_date": "2026-12-03",
+  "pdf_creation_timestamp_utc": "2026-12-02T15:03:10Z",
+  "pdf_creation_timestamp_jst": "2026-12-03T00:03:10+09:00",
+  "capture_software": "Chrome 156 / Skia PDF (PDF metadata)",
+  "page_count": 5,
+  "file_size_bytes": 205905,
+  "sha256": "e9eee634fc6a7f7d399f710407b2bc4d225448cd914050f599639071d59d0a6b",
+  "preserved_in_repository": true,
+  "individual_wayback_status": "pending",
+  "wayback_verification_note": "The supplied URL has concatenated catalogue paths and returned HTTP 404. The corrected URL at 15:04:17 UTC also returned HTTP 404, and the Internet Archive availability API reported no snapshot.",
+  "identity_facts": {
+    "ndl_pid": "14984478",
+    "persistent_identifier": "info:ndljp/pid/14984478",
+    "author": "Johnny Kao",
+    "title": "How to stay in control when AI does the work : a practical framework for delegation, judgment, and accountability",
+    "preservation_date": "2026-08-27",
+    "format": "EPUB",
+    "access_restrictions": "On-site access only"
+  },
+  "caveats": [
+    "Catalogue printout, not the deposited book.",
+    "PDF creation timestamp is from embedded metadata; it is not the institutional preservation date."
+  ]
+}

@@ -42,8 +42,15 @@
       "result_list_verified": false,
       "scope": "search page only"
     },
-    "individual_catalogue_page_archive_status": "pending",
-    "preserved_in_repository": false
+    "individual_catalogue_page_archive_status": "verified",
+    "preserved_in_repository": true,
+    "pdf_snapshot": {
+      "repository_path": "records/national-diet-library/2026-12-02/14984479/evidence/catalogue-record.pdf",
+      "capture_manifest": "records/national-diet-library/2026-12-02/14984479/evidence/capture-manifest.json",
+      "sha256": "26155d70da2eca8491d37d59c100019b3cc32ef0bdd7307f81000a2cde1e89d4",
+      "page_count": 5,
+      "pdf_creation_timestamp_utc": "2026-12-02T15:03:03Z"
+    }
   },
   "public_sources": {
     "ndl_search_record": "https://ndlsearch.ndl.go.jp/books/R100000039-I14984479",
@@ -52,7 +59,10 @@
     "author_search_verification_http_status": 503,
     "author_search_wayback_snapshot": "https://web.archive.org/web/20261202145028/https://ndlsearch.ndl.go.jp/search?https://ndlsearch.ndl.go.jp/search?cs=bib&f-ht=ndl&keyword=Johnny+Kaocs=bib&f-ht=ndl&keyword=Johnny+Kao",
     "author_search_wayback_timestamp_utc": "2026-12-02T14:50:28Z",
-    "publisher_book_page": "https://www.amazon.co.jp/dp/B0GX2ZVVFM"
+    "publisher_book_page": "https://www.amazon.co.jp/dp/B0GX2ZVVFM",
+    "individual_wayback_verification_note": "The supplied Wayback capture was replayed and matched the title and persistent identifier.",
+    "individual_wayback_snapshot": "https://web.archive.org/web/20261202150243/https://ndlsearch.ndl.go.jp/books/R100000039-I14984479",
+    "individual_wayback_timestamp_utc": "2026-12-02T15:02:43Z"
   },
   "maintained_by": "Johnny Kao"
 }
