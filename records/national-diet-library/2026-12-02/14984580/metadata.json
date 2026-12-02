@@ -1,0 +1,58 @@
+{
+  "record_date": "2026-12-02",
+  "record_date_basis": "public catalogue verification",
+  "institution": {
+    "name": "National Diet Library",
+    "native_name": "国立国会図書館",
+    "country": "Japan"
+  },
+  "publication": {
+    "title": "Wie Sie die Kontrolle behalten, wenn KI die Arbeit übernimmt : Ein praktischer Rahmen für Delegation, Urteilsvermögen und Verantwortung",
+    "author": "Johnny Kao",
+    "publisher": "Japan : Johnny Kao",
+    "publication_date": "2026-08",
+    "format": "EPUB",
+    "media_type": "application/epub+zip",
+    "language": "German",
+    "language_code": "ger"
+  },
+  "identifiers": {
+    "ndl_search_record_id": "R100000039-I14984580",
+    "ndl_pid": "14984580",
+    "persistent_identifier": "info:ndljp/pid/14984580"
+  },
+  "catalogue_record": {
+    "collection": "National Diet Library Digital Collections > Electronic Books and Periodicals > Other",
+    "collection_basis": "オンライン資料収集制度",
+    "received_at": "2026-08-30T03:55:16+09:00",
+    "preservation_date": "2026-08-30",
+    "access": "国立国会図書館内限定公開",
+    "library_or_individual_transmission": false,
+    "remote_copying": false,
+    "printing": false
+  },
+  "evidence": {
+    "public_bibliographic_record": true,
+    "catalogue_inclusion": true,
+    "digital_preservation_confirmed_by_catalogue": true,
+    "persistent_identifier": true,
+    "digital_collections_full_text_access_tested": false,
+    "shared_search_page_archive": {
+      "replay_accessible": true,
+      "result_list_verified": false,
+      "scope": "search page only"
+    },
+    "individual_catalogue_page_archive_status": "pending",
+    "preserved_in_repository": false
+  },
+  "public_sources": {
+    "ndl_search_record": "https://ndlsearch.ndl.go.jp/books/R100000039-I14984580",
+    "ndl_digital_collections": "https://dl.ndl.go.jp/pid/14984580",
+    "author_search": "https://ndlsearch.ndl.go.jp/search?cs=bib&f-ht=ndl&keyword=Johnny+Kao",
+    "author_search_verification_http_status": 503,
+    "author_search_wayback_snapshot": "https://web.archive.org/web/20261202145028/https://ndlsearch.ndl.go.jp/search?https://ndlsearch.ndl.go.jp/search?cs=bib&f-ht=ndl&keyword=Johnny+Kaocs=bib&f-ht=ndl&keyword=Johnny+Kao",
+    "author_search_wayback_timestamp_utc": "2026-12-02T14:50:28Z",
+    "publisher_book_page": "https://www.amazon.de/dp/B0HH4Y48RH"
+  },
+  "maintained_by": "Johnny Kao"
+}
