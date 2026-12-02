@@ -13,8 +13,8 @@
   "file_size_bytes": 205905,
   "sha256": "e9eee634fc6a7f7d399f710407b2bc4d225448cd914050f599639071d59d0a6b",
   "preserved_in_repository": true,
-  "individual_wayback_status": "pending",
-  "wayback_verification_note": "The supplied URL has concatenated catalogue paths and returned HTTP 404. The corrected URL at 15:04:17 UTC also returned HTTP 404, and the Internet Archive availability API reported no snapshot.",
+  "individual_wayback_status": "verified",
+  "wayback_verification_note": "The newly supplied individual snapshot was replayed successfully (HTTP 200) and matched the title, author, persistent identifier, collection basis, receipt and preservation dates, EPUB format and access restrictions. Earlier malformed URLs returned HTTP 404.",
   "identity_facts": {
     "ndl_pid": "14984478",
     "persistent_identifier": "info:ndljp/pid/14984478",
@@ -27,5 +27,7 @@
   "caveats": [
     "Catalogue printout, not the deposited book.",
     "PDF creation timestamp is from embedded metadata; it is not the institutional preservation date."
-  ]
+  ],
+  "public_wayback_url": "https://web.archive.org/web/20261202152445/https://ndlsearch.ndl.go.jp/books/R100000039-I14984478",
+  "wayback_timestamp_utc": "2026-12-02T15:24:45Z"
 }

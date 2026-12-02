@@ -40,8 +40,8 @@ The official NDL Search record was directly checked on 2026-12-02. It identifies
 - [Wayback Machine — shared author search page](https://web.archive.org/web/20261202145028/https://ndlsearch.ndl.go.jp/search?https://ndlsearch.ndl.go.jp/search?cs=bib&f-ht=ndl&keyword=Johnny+Kaocs=bib&f-ht=ndl&keyword=Johnny+Kao)
 - Timestamp in supplied archive URL: 2026-12-02 14:50:28 UTC.
 - The supplied URL contains duplicated search parameters. Replay returned an NDL Search page, but the retrieved content did not expose the individual result listings. It is retained as a search-page reference only, not as proof of an archived copy of this bibliographic record.
-- Individual catalogue-page Wayback snapshot: **Pending**.
-- The supplied URL has concatenated catalogue paths and returned HTTP 404. The corrected URL at 15:04:17 UTC also returned HTTP 404, and the Internet Archive availability API reported no snapshot.
+- [Individual catalogue-page Wayback snapshot](https://web.archive.org/web/20261202152445/https://ndlsearch.ndl.go.jp/books/R100000039-I14984478) — 2026-12-02T15:24:45Z (verified).
+- The newly supplied individual snapshot was replayed successfully (HTTP 200) and matched the title, author, persistent identifier, collection basis, receipt and preservation dates, EPUB format and access restrictions. Earlier malformed URLs returned HTTP 404.
 - [PDF snapshot](evidence/catalogue-record.pdf) — five-page printout of the live official catalogue, created 2026-12-02T15:03:10Z (PDF metadata; 2026-12-03 JST).
 - [Capture manifest](evidence/capture-manifest.json) — SHA-256, file size, source and provenance.
 
@@ -52,12 +52,12 @@ The official NDL Search record was directly checked on 2026-12-02. It identifies
 - EPUB preservation date and collection basis: **Confirmed from official catalogue metadata**
 - On-site-only access classification: **Confirmed from official catalogue metadata**
 - Shared search-page archive: **Available as a page reference; result listings not verified**
-- Individual bibliographic-page archive: **Pending**
+- Individual bibliographic-page archive: **Verified**
 - Repository-preserved catalogue PDF: **Verified and preserved**
 
 ## Preservation
 
-This record retains the live official bibliographic URL, its linked NDL Digital Collections persistent URL, and the shared external search-page archive. The public catalogue printout is preserved as a PDF in this repository with SHA-256 and provenance in its capture manifest. The individual Wayback snapshot remains pending.
+This record retains the live official bibliographic URL, its linked NDL Digital Collections persistent URL, and the shared external search-page archive. The public catalogue printout is preserved as a PDF in this repository with SHA-256 and provenance in its capture manifest. An individual Wayback snapshot is also verified.
 
 ## Scope
 

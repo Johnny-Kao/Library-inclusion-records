@@ -42,7 +42,7 @@
       "result_list_verified": false,
       "scope": "search page only"
     },
-    "individual_catalogue_page_archive_status": "pending",
+    "individual_catalogue_page_archive_status": "verified",
     "preserved_in_repository": true,
     "pdf_snapshot": {
       "repository_path": "records/national-diet-library/2026-12-02/14984478/evidence/catalogue-record.pdf",
@@ -60,7 +60,9 @@
     "author_search_wayback_snapshot": "https://web.archive.org/web/20261202145028/https://ndlsearch.ndl.go.jp/search?https://ndlsearch.ndl.go.jp/search?cs=bib&f-ht=ndl&keyword=Johnny+Kaocs=bib&f-ht=ndl&keyword=Johnny+Kao",
     "author_search_wayback_timestamp_utc": "2026-12-02T14:50:28Z",
     "publisher_book_page": "https://www.amazon.co.jp/dp/B0HG7XV4Q3",
-    "individual_wayback_verification_note": "The supplied URL has concatenated catalogue paths and returned HTTP 404. The corrected URL at 15:04:17 UTC also returned HTTP 404, and the Internet Archive availability API reported no snapshot."
+    "individual_wayback_verification_note": "The newly supplied individual snapshot was replayed successfully (HTTP 200) and matched the title, author, persistent identifier, collection basis, receipt and preservation dates, EPUB format and access restrictions. Earlier malformed URLs returned HTTP 404.",
+    "individual_wayback_snapshot": "https://web.archive.org/web/20261202152445/https://ndlsearch.ndl.go.jp/books/R100000039-I14984478",
+    "individual_wayback_timestamp_utc": "2026-12-02T15:24:45Z"
   },
   "maintained_by": "Johnny Kao"
 }
